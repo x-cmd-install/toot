@@ -1,5 +1,30 @@
-- repo: debian_12
-  subrepo: bookworm/main
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: toot
+  binname: toot
+  visiblename: toot
+  version: 0.52.1
+  origversion: 0.52.1-1
+  status: newest
+  summary: A Mastodon CLI client
+  licenses:
+    - GPL-3.0-only
+- repo: homebrew
+  srcname: toot
+  visiblename: toot
+  version: 0.52.1
+  origversion: null
+  status: newest
+  summary: Mastodon CLI & TUI
+- repo: homebrew
+  srcname: toot
+  visiblename: toot
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Mastodon CLI & TUI
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: toot
   binnames:
     - toot
@@ -26,42 +51,6 @@
     - team+python@tracker.debian.org
   categories:
     - misc
-- repo: slackbuilds
-  srcname: network/toot
-  visiblename: network/toot
-  version: 0.41.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - sultmhoor+sb@gmail.com
-  categories:
-    - network
-- repo: t2
-  srcname: toot
-  visiblename: toot
-  version: 0.52.1
-  origversion: null
-  status: newest
-  summary: Mastodon cli & tui
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - GPL3
-  categories:
-    - extra/base
-- repo: alpine_3_17
-  subrepo: community
-  srcname: toot
-  binname: toot
-  visiblename: toot
-  version: 0.29.0
-  origversion: 0.29.0-r0
-  status: outdated
-  summary: mastodon cli & tui
-  maintainers:
-    - galen@galenabell.com
-  licenses:
-    - GPL-3.0-only
 - repo: raspbian_testing
   subrepo: main
   srcname: toot
@@ -76,6 +65,49 @@
     - jcc@debian.org
   categories:
     - misc
+- repo: kali_rolling
+  subrepo: main
+  srcname: toot
+  binnames:
+    - toot
+  visiblename: toot
+  version: 0.52.1
+  origversion: 0.52.1-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - jcc@debian.org
+  categories:
+    - misc
+- repo: gnuguix
+  srcname: toot
+  binname: toot
+  visiblename: toot
+  version: 0.50.1
+  origversion: null
+  status: outdated
+  summary: Mastodon CLI client
+- repo: haikuports_master
+  srcname: net-im/toot
+  visiblename: net-im/toot
+  version: 0.42.0
+  origversion: null
+  status: outdated
+  categories:
+    - net-im
+- repo: alpine_3_17
+  subrepo: community
+  srcname: toot
+  binname: toot
+  visiblename: toot
+  version: 0.29.0
+  origversion: 0.29.0-r0
+  status: outdated
+  summary: mastodon cli & tui
+  maintainers:
+    - galen@galenabell.com
+  licenses:
+    - GPL-3.0-only
 - repo: alpine_3_18
   subrepo: community
   srcname: toot
@@ -309,6 +341,20 @@
     - python-apps-team@lists.alioth.debian.org
   categories:
     - misc
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: toot
+  binnames:
+    - toot
+  visiblename: toot
+  version: 0.34.1
+  origversion: 0.34.1-1
+  status: outdated
+  maintainers:
+    - jcc@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - misc
 - repo: debian_13
   subrepo: trixie/main
   srcname: toot
@@ -337,6 +383,17 @@
     - jcc@debian.org
   categories:
     - misc
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: toot
+  binname: toot
+  visiblename: toot
+  version: 0.52.1
+  origversion: 0.52.1-1
+  status: newest
+  summary: A Mastodon CLI client
+  licenses:
+    - GPL-3.0-only
 - repo: debian_unstable
   subrepo: sid/main
   srcname: toot
@@ -586,50 +643,6 @@
     - GPL-3
   categories:
     - net-misc
-- repo: gnuguix
-  srcname: toot
-  binname: toot
-  visiblename: toot
-  version: 0.50.1
-  origversion: null
-  status: outdated
-  summary: Mastodon CLI client
-- repo: haikuports_master
-  srcname: net-im/toot
-  visiblename: net-im/toot
-  version: 0.42.0
-  origversion: null
-  status: outdated
-  categories:
-    - net-im
-- repo: homebrew
-  srcname: toot
-  visiblename: toot
-  version: 0.52.1
-  origversion: null
-  status: newest
-  summary: Mastodon CLI & TUI
-- repo: homebrew
-  srcname: toot
-  visiblename: toot
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Mastodon CLI & TUI
-- repo: kali_rolling
-  subrepo: main
-  srcname: toot
-  binnames:
-    - toot
-  visiblename: toot
-  version: 0.52.1
-  origversion: 0.52.1-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - jcc@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: net-misc/toot
   visiblename: net-misc/toot
@@ -697,28 +710,6 @@
   categories:
     - net
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: toot
-  binname: toot
-  visiblename: toot
-  version: 0.52.1
-  origversion: 0.52.1-1
-  status: newest
-  summary: A Mastodon CLI client
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: toot
-  binname: toot
-  visiblename: toot
-  version: 0.52.1
-  origversion: 0.52.1-1
-  status: newest
-  summary: A Mastodon CLI client
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_unstable
   subrepo: extra
   srcname: toot
   binname: toot
@@ -814,17 +805,6 @@
   categories:
     - net
 - repo: parabola
-  subrepo: extra
-  srcname: toot
-  binname: toot
-  visiblename: toot
-  version: 0.52.1
-  origversion: 0.52.1-1
-  status: newest
-  summary: A Mastodon CLI client
-  licenses:
-    - GPL-3.0-only
-- repo: parabola
   subrepo: pcr
   srcname: toot
   binname: toot
@@ -835,6 +815,17 @@
   summary: CLI and TUI clients for Mastodon federated services
   licenses:
     - GPL3
+- repo: parabola
+  subrepo: extra
+  srcname: toot
+  binname: toot
+  visiblename: toot
+  version: 0.52.1
+  origversion: 0.52.1-1
+  status: newest
+  summary: A Mastodon CLI client
+  licenses:
+    - GPL-3.0-only
 - repo: pardus_21
   subrepo: main
   srcname: toot
@@ -913,20 +904,6 @@
     - vins@netbsd.org
   categories:
     - chat
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: toot
-  binnames:
-    - toot
-  visiblename: toot
-  version: 0.21.0
-  origversion: 0.21.0-1
-  status: outdated
-  maintainers:
-    - jcc@debian.org
-    - python-apps-team@lists.alioth.debian.org
-  categories:
-    - web
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: toot
@@ -963,20 +940,29 @@
   origversion: null
   status: newest
   summary: Mastodon CLI client
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: toot
-  binnames:
-    - toot
-  visiblename: toot
-  version: 0.34.1
-  origversion: 0.34.1-1
+- repo: slackbuilds
+  srcname: network/toot
+  visiblename: network/toot
+  version: 0.41.1
+  origversion: null
   status: outdated
   maintainers:
-    - jcc@debian.org
-    - team+python@tracker.debian.org
+    - sultmhoor+sb@gmail.com
   categories:
-    - misc
+    - network
+- repo: t2
+  srcname: toot
+  visiblename: toot
+  version: 0.52.1
+  origversion: null
+  status: newest
+  summary: Mastodon cli & tui
+  maintainers:
+    - rene@exactco.de
+  licenses:
+    - GPL3
+  categories:
+    - extra/base
 - repo: ubuntu_20_04
   subrepo: focal/universe
   srcname: toot
