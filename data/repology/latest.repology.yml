@@ -1,5 +1,12 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: homebrew
+  srcname: toot
+  visiblename: toot
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Mastodon CLI & TUI
+- repo: kali_rolling
+  subrepo: main
   srcname: toot
   binnames:
     - toot
@@ -10,34 +17,6 @@
   maintainers:
     - team+python@tracker.debian.org
     - jcc@debian.org
-  categories:
-    - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: toot
-  binnames:
-    - toot
-  visiblename: toot
-  version: 0.48.1
-  origversion: 0.48.1-0
-  status: outdated
-  maintainers:
-    - jcc@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: toot
-  binnames:
-    - toot
-  visiblename: toot
-  version: 0.27.0
-  origversion: 0.27.0-1
-  status: outdated
-  maintainers:
-    - jcc@debian.org
-    - python-apps-team@lists.alioth.debian.org
   categories:
     - misc
 - repo: alpine_3_18
@@ -355,20 +334,48 @@
     - jcc@debian.org
   categories:
     - misc
-- repo: fedora_40
-  subrepo: release
+- repo: deepin_25
+  subrepo: community
   srcname: toot
   binnames:
     - toot
   visiblename: toot
-  version: 0.42.0
-  origversion: 0.42.0-2.fc40
-  status: legacy
-  summary: A CLI and TUI tool for interacting with Mastodon
-  licenses:
-    - GPLv3
+  version: 0.48.1
+  origversion: 0.48.1-0
+  status: outdated
+  maintainers:
+    - jcc@debian.org
+    - team+python@tracker.debian.org
   categories:
-    - Unspecified
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: toot
+  binnames:
+    - toot
+  visiblename: toot
+  version: 0.27.0
+  origversion: 0.27.0-1
+  status: outdated
+  maintainers:
+    - jcc@debian.org
+    - python-apps-team@lists.alioth.debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: toot
+  binnames:
+    - toot
+  visiblename: toot
+  version: 0.52.1
+  origversion: 0.52.1-1
+  status: newest
+  maintainers:
+    - team+python@tracker.debian.org
+    - jcc@debian.org
+  categories:
+    - misc
 - repo: fedora_40
   subrepo: updates
   srcname: toot
@@ -381,6 +388,20 @@
   summary: A CLI and TUI tool for interacting with Mastodon
   licenses:
     - GPL-3.0-only
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: toot
+  binnames:
+    - toot
+  visiblename: toot
+  version: 0.42.0
+  origversion: 0.42.0-2.fc40
+  status: legacy
+  summary: A CLI and TUI tool for interacting with Mastodon
+  licenses:
+    - GPLv3
   categories:
     - Unspecified
 - repo: fedora_41
@@ -528,14 +549,6 @@
   origversion: null
   status: outdated
   summary: Mastodon CLI client
-- repo: haikuports_master
-  srcname: net-im/toot
-  visiblename: net-im/toot
-  version: 0.42.0
-  origversion: null
-  status: outdated
-  categories:
-    - net-im
 - repo: homebrew
   srcname: toot
   visiblename: toot
@@ -543,27 +556,6 @@
   origversion: null
   status: newest
   summary: Mastodon CLI & TUI
-- repo: homebrew
-  srcname: toot
-  visiblename: toot
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Mastodon CLI & TUI
-- repo: kali_rolling
-  subrepo: main
-  srcname: toot
-  binnames:
-    - toot
-  visiblename: toot
-  version: 0.52.1
-  origversion: 0.52.1-1
-  status: newest
-  maintainers:
-    - team+python@tracker.debian.org
-    - jcc@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: net-misc/toot
   visiblename: net-misc/toot
@@ -735,6 +727,20 @@
     - me@aleksana.moe
   licenses:
     - GPL-3.0-only
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: toot
+  binnames:
+    - toot
+  visiblename: toot
+  version: 0.41.1
+  origversion: 0.41.1-1
+  status: outdated
+  maintainers:
+    - jcc@debian.org
+    - team+python@tracker.debian.org
+  categories:
+    - universe/misc
 - repo: nix_unstable
   srcname: toot
   visiblename: toot
@@ -774,7 +780,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: toot
   binnames:
     - toot
@@ -788,7 +794,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: toot
   binnames:
     - toot
@@ -960,20 +966,6 @@
   visiblename: toot
   version: 0.28.0
   origversion: 0.28.0-2
-  status: outdated
-  maintainers:
-    - jcc@debian.org
-    - team+python@tracker.debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: toot
-  binnames:
-    - toot
-  visiblename: toot
-  version: 0.41.1
-  origversion: 0.41.1-1
   status: outdated
   maintainers:
     - jcc@debian.org
