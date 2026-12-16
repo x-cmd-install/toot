@@ -56,30 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 4 | 0 | 2 | 3 |
-| 360d | 2025-12-20 | 3 | 4 | 4 | 5 | 3 | 15 |
-| last720d | 2024-12-25 | 8 | 14 | 5 | 23 | 22 | 102 |
-
-## Distribution status
-
-Reported by **82** distros on [repology.org](https://repology.org/project/toot). **32** are ✅ on the latest upstream release, **44** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.52.1` | ✅ latest |
-| Debian 14 | `0.52.1` | ✅ latest |
-| Debian 13 | `0.48.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.51.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.41.1` | ⚠️ outdated |
-| Arch | `0.52.1` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `0.52.1` | ✅ latest |
-| Nix unstable | `0.52.1` | ✅ latest |
-| Void | `0.52.1` | ✅ latest |
-| Alpine edge | `0.52.1` | ✅ latest |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 4 | 0 | 2 | 3 |
+| 360d | 2025-12-21 | 3 | 3 | 4 | 5 | 3 | 15 |
+| last720d | 2024-12-26 | 8 | 14 | 5 | 23 | 22 | 102 |
 
 ## Improve this data
 
@@ -90,4 +72,4 @@ Install metadata for toot lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:49:00Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:48:40Z._
