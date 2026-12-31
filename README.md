@@ -31,8 +31,8 @@ Overall score: **3.3 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (2/10) — Found 8/27 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (0/10) — 1 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 
 ## Source
 
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,334 · **Forks**: 127 · **Open issues**: 342 · **Contributors**: 54
+- **Stars**: 1,334 · **Forks**: 128 · **Open issues**: 342 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 123 · **Open PRs**: 9 · **Closed issues**: 218 · **Open issues**: 124 · **Commits**: 1143
+- **Releases**: 64 · **Merged PRs**: 123 · **Open PRs**: 12 · **Closed issues**: 218 · **Open issues**: 124 · **Commits**: 1143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 6 | 0 | 2 | 1 |
-| 360d | 2026-01-04 | 3 | 3 | 6 | 5 | 3 | 15 |
-| last720d | 2025-01-09 | 8 | 13 | 7 | 23 | 21 | 101 |
+| 30d | 2026-12-01 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 6 | 0 | 1 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 9 | 0 | 2 | 1 |
+| 360d | 2026-01-05 | 3 | 3 | 9 | 5 | 3 | 15 |
+| last720d | 2025-01-10 | 8 | 13 | 10 | 23 | 21 | 101 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for toot lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:12:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:12:32Z._
